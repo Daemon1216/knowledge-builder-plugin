@@ -11,7 +11,7 @@
       "name": "knowledge-builder",
       "description": "Extract valuable CS & software engineering knowledge from conversations into a structured personal knowledge base. Covers programming languages, architecture, databases, OS, networking, algorithms, compilers, infrastructure, and dev tools.",
       "version": "1.0.0",
-      "source": ".",
+      "source": "./",
       "category": "learning",
       "keywords": [
         "knowledge-base",
