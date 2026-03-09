@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "knowledge-builder-marketplace",
+  "description": "CS Knowledge Builder - automatically extract and organize computer science knowledge from Claude Code conversations",
+  "owner": {
+    "name": "reallllxh",
+    "email": "reallllxh@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "knowledge-builder",
+      "description": "Extract valuable CS & software engineering knowledge from conversations into a structured personal knowledge base. Covers programming languages, architecture, databases, OS, networking, algorithms, compilers, infrastructure, and dev tools.",
+      "version": "1.0.0",
+      "source": ".",
+      "category": "learning",
+      "keywords": [
+        "knowledge-base",
+        "cs-fundamentals",
+        "learning",
+        "note-taking",
+        "knowledge-graph"
+      ]
+    }
+  ]
+}
